@@ -1,8 +1,11 @@
 {
-  "name": "mqtt_uns_viewer",
+  "name": "@iflow-mcp/slalaure-mqtt_uns_viewer",
   "version": "1.5.0",
   "description": "A lightweight, real-time web application to visualize MQTT topic trees and dynamic SVG graphics based on Unified Namespace (UNS) messages.",
   "main": "server.js",
+  "bin": {
+    "iflow-mcp_slalaure-mqtt-uns-viewer": "./mcp_server.mjs"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"

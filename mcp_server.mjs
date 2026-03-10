@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /**
  * @license Apache License, Version 2.0 (the "License")
  * Unless required by applicable law or agreed to in writing, software
